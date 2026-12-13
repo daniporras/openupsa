@@ -1,0 +1,9 @@
+PREFIX cerif: <http://eurocris.org/ontology/cerif#>
+
+SELECT ?project ?title ?startDate ?endDate
+WHERE {
+  ?project cerif:title ?title ;
+           cerif:startDate ?startDate ;
+           cerif:endDate ?endDate .
+}
+ORDER BY ?startDate

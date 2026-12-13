@@ -1,0 +1,13 @@
+CURRICULUM VITAE NORMALIZADO
+DATOS DE EJEMPLO - PERSONA FICTICIA
+
+Apellidos: Ejemplo Prueba
+Nombre: Ana
+Nacionalidad: España
+Correo electrónico: ana@example.org
+ORCID: 0000-0000-0000-0000
+ScopusID: 00000000000
+ResearcherID: X-0000-0000
+
+Nombre del proyecto: Datos abiertos de ejemplo
+Nombre del congreso: Congreso ficticio
