@@ -24,6 +24,18 @@ La información sobre la investigación de una universidad está en muchos sitio
 
 [CERIF](https://eurocris.org/services/main-features-cerif) es el modelo europeo para describir información de investigación.
 
+## Capturas
+
+Muestran la aplicación de escritorio original, con datos inventados y una base de datos simulada.
+
+**Importación de un currículo académico en PDF**
+
+![Pantalla de importación con los datos de una investigadora inventada](images/cv-import.png)
+
+**Prototipo de consulta semántica**
+
+![Pantalla con una consulta SPARQL que usa términos de CERIF](images/semantic-query.png)
+
 ## Cómo encajan las piezas
 
 ```mermaid

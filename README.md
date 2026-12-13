@@ -24,6 +24,18 @@ Information about a university's research lives in many places: CVs in PDF, web 
 
 [CERIF](https://eurocris.org/services/main-features-cerif) is the European model for describing research information.
 
+## Screenshots
+
+These show the original desktop application, running with invented data and a simulated database.
+
+**Importing an academic CV from a PDF**
+
+![CV import screen with the details of an invented researcher](images/cv-import.png)
+
+**Semantic query prototype**
+
+![Screen with a SPARQL query that uses CERIF terms](images/semantic-query.png)
+
 ## How it fits together
 
 ```mermaid
