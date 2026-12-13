@@ -26,7 +26,7 @@ La información sobre la investigación de una universidad está en muchos sitio
 
 ## Capturas
 
-Muestran la aplicación de escritorio original, con datos inventados y una base de datos simulada.
+Muestran la aplicación y la web originales, con datos inventados y una base de datos simulada. He quitado los logotipos y las fotos de la universidad. Los totales de la parte superior de la web son cifras fijas de la página original.
 
 **Importación de un currículo académico en PDF**
 
@@ -35,6 +35,14 @@ Muestran la aplicación de escritorio original, con datos inventados y una base 
 **Prototipo de consulta semántica**
 
 ![Pantalla con una consulta SPARQL que usa términos de CERIF](images/semantic-query.png)
+
+**Web: portada**
+
+![Portada con investigadores y grupos de investigación inventados](images/website-home.png)
+
+**Web: ficha de un investigador**
+
+![Ficha de una investigadora inventada, con proyectos y publicaciones](images/website-researcher.png)
 
 ## Cómo encajan las piezas
 

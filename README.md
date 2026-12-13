@@ -26,7 +26,7 @@ Information about a university's research lives in many places: CVs in PDF, web 
 
 ## Screenshots
 
-These show the original desktop application, running with invented data and a simulated database.
+These show the original application and website, running with invented data and a simulated database. University logos and photos have been removed. The totals at the top of the website are fixed figures from the original page.
 
 **Importing an academic CV from a PDF**
 
@@ -35,6 +35,14 @@ These show the original desktop application, running with invented data and a si
 **Semantic query prototype**
 
 ![Screen with a SPARQL query that uses CERIF terms](images/semantic-query.png)
+
+**Website: home page**
+
+![Home page with invented researchers and research groups](images/website-home.png)
+
+**Website: researcher profile**
+
+![Profile of an invented researcher with projects and publications](images/website-researcher.png)
 
 ## How it fits together
 
